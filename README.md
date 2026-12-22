@@ -18,7 +18,6 @@ I enjoy building full-stack applications, solving engineering problems, and expl
 - [**Concordia Smart Locker System**](YOUR_SMART_LOCKER_LINK): Full-stack locker management system featuring smart access control, two-factor authentication, locker booking, embedded hardware integration, and real-time monitoring. *React, Firebase, SQL, C*
 - [**Backdoor Attacks in Deep Neural Networks**](YOUR_RESEARCH_PROJECT_LINK): Research project investigating time-series backdoor attacks, TrojanNet-style trigger detection, and vulnerabilities in power-system security. *Python, TensorFlow, Keras, NumPy*
 - [**Education MindA.I.lytics**](YOUR_EDUCATION_PROJECT_LINK): Deep learning CNN application for facial expression analysis using FER2013, exploring model variants and bias mitigation across age and gender. *Python, NumPy, Scikit-learn, PyTorch*
-- [**Discount Finder**](YOUR_DISCOUNT_FINDER_LINK): Web application for discovering local discounts and deals, featuring retailer API data structures and a user-friendly interface. *React, Node.js*
 
 ### Let's connect!
 
