@@ -8,7 +8,7 @@ I enjoy building full-stack applications, solving engineering problems, and expl
 
 ### I code with
 
-[Python, TypeScript, JavaScript, Java, Go, React, Next.js, Node.js, Express, PostgreSQL, MySQL, MongoDB, Firebase, Docker, AWS](https://skillicons.dev/icons?i=python,ts,js,java,go,react,nextjs,nodejs,express,postgres,mysql,mongodb,firebase,docker,aws)
+[![My Skills](https://skillicons.dev/icons?i=python,ts,js,java,go,react,nextjs,nodejs,express,postgres,mysql,mongodb,firebase,docker,aws)](https://skillicons.dev)
 
 ### Featured projects
 
